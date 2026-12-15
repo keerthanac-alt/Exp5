@@ -1,1 +1,2 @@
 Hello this is first git file 
+Add new message to update it 
